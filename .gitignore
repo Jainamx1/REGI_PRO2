@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist-electron/
+dist-server/
+dist-tests/
+release/
+*.db
+*.db-wal
+*.db-shm
+*.pdkbackup
+tests/spikes/hindi-pdf-test/output/
+.env
+.env.local
+scratch/

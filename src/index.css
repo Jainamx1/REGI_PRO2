@@ -1,0 +1,80 @@
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/inter/700.css';
+@import '@fontsource/noto-sans-devanagari/400.css';
+@import '@fontsource/noto-sans-devanagari/600.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --pd-sidebar-bg: #0f2a2e;
+  --pd-primary: #0f766e;
+  --pd-primary-hover: #115e59;
+  --pd-saffron: #f59e0b;
+  --pd-page-bg: #faf6ee;
+  --pd-card-bg: #ffffff;
+  --pd-border: #e5e7eb;
+  --pd-text: #111827;
+  --pd-text-secondary: #4b5563;
+  --pd-success: #15803d;
+  --pd-warning: #b45309;
+  --pd-danger: #b91c1c;
+  --pd-info: #1d4ed8;
+}
+
+html.dark {
+  color-scheme: dark;
+  --pd-page-bg: #0b1315;
+  --pd-card-bg: #122024;
+  --pd-border: #23383e;
+  --pd-text: #f1f5f9;
+  --pd-text-secondary: #cbd5e1;
+}
+
+html.dark body {
+  background-color: var(--pd-page-bg);
+  color: var(--pd-text);
+}
+
+html.dark .bg-white {
+  background-color: var(--pd-card-bg) !important;
+}
+
+html.dark .bg-canvas {
+  background-color: var(--pd-page-bg) !important;
+}
+
+html.dark .border-borderSoft {
+  border-color: var(--pd-border) !important;
+}
+
+html.dark .text-ink {
+  color: var(--pd-text) !important;
+}
+
+html.dark .text-ink-secondary {
+  color: var(--pd-text-secondary) !important;
+}
+
+@layer base {
+  html,
+  body {
+    font-size: 14px;
+    line-height: 1.5;
+    font-family: 'Inter', 'Noto Sans Devanagari', 'Nirmala UI', sans-serif;
+    background-color: var(--pd-page-bg);
+    color: var(--pd-text);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--pd-primary);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
